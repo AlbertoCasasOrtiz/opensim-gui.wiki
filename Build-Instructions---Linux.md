@@ -10,7 +10,7 @@ Note: Tested on Ubuntu 18.04. These instructions should work for other distribut
 
     `./opensim-linux-build-script.sh`
 
-5. Wait until the building process has finished.
+3. Wait until the building process has finished.
 
 ## Troubleshooting:
 
