@@ -1,14 +1,12 @@
 # Build Instructions - Linux
 
-Note: Tested on Ubuntu 18.04.
+Note: Tested on Ubuntu 18.04. These instructions should work for other distributions with some modifications (e.g., package manager, package names, etc).
+
+## Build Instructions:
 
 1. Download the build script from [here](https://gist.github.com/AlbertoCasasOrtiz/6e4dce4cb8448e4989e33dae741df948).
 
-2. Open terminal.
-
-3. Navigate to the folder where the script is located using the command `cd`.
-
-4. Execute the script:
+2. Open terminal and execute the script as follows:
 
     `./opensim-linux-build-script.sh`
 
